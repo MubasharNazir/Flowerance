@@ -3,7 +3,10 @@ import Link from "next/link";
 import Heading from "@/components/Section";
 import { wa } from "@/lib/data";
 
-export const metadata = { title: "About us | Flowerance" };
+export const metadata = {
+  title: "Our Story: Perfumes with Character",
+  description: "Flowerance makes perfumes to be noticed and remembered, each with its own name, artwork and black presentation box. Serving all seven emirates.",
+};
 
 const values = [
   ["Character first", "We name and design each fragrance as its own personality, never a copy of the one before."],

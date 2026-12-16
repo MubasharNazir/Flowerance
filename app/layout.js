@@ -8,8 +8,11 @@ const serif = Marcellus({ weight: "400", subsets: ["latin"], variable: "--serif"
 const sans = Jost({ subsets: ["latin"], variable: "--sans" });
 
 export const metadata = {
-  title: "Flowerance | Perfumes in the UAE",
-  description: "Explore Flowerance perfumes from AED 59 and order on WhatsApp in the UAE.",
+  title: {
+    default: "Flowerance | Signature Perfumes in the UAE from AED 59",
+    template: "%s | Flowerance",
+  },
+  description: "Seven perfumes with their own name, artwork and character, each in a gift-ready black box. From AED 59, delivered across the UAE. Order on WhatsApp.",
 };
 
 export const viewport = { width: "device-width", initialScale: 1 };

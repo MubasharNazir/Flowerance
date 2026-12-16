@@ -9,7 +9,12 @@ export const generateStaticParams = () => perfumes.map(({ slug }) => ({ slug }))
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  return { title: `${perfumes.find((p) => p.slug === slug)?.name} | Flowerance` };
+  const p = perfumes.find((x) => x.slug === slug);
+  if (!p) return {};
+  return {
+    title: `${p.name}: ${p.tag} Perfume, ${aed(p.price)}`,
+    description: `${p.name} by Flowerance. ${p.line} ${p.mood} ${aed(p.price)} in a gift-ready black box. Order on WhatsApp in the UAE.`,
+  };
 }
 
 export default async function Product({ params }) {

@@ -2,7 +2,10 @@ import { Suspense } from "react";
 import Heading from "@/components/Section";
 import Browse from "./Browse";
 
-export const metadata = { title: "Collection | Flowerance" };
+export const metadata = {
+  title: "Shop 7 Perfumes in the UAE, AED 59 to 149",
+  description: "Browse the Flowerance collection: De Platinum, Scentiment, Mysterious, Above the Sky, Chase Me, Involve and 7 O'Clock. Gift-ready box, order on WhatsApp.",
+};
 
 export default function Collection() {
   return (
