@@ -59,7 +59,7 @@ export default function About() {
       <section className="section cta">
         <div className="container center-text">
           <h2>Find the scent that feels like you</h2>
-          <p>Seven fragrances, from AED 59.</p>
+          <p>Staring from AED 59</p>
           <Link className="btn" href="/collection">Explore the collection</Link>
         </div>
       </section>
